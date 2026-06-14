@@ -13,6 +13,7 @@ RPCA (RajISG Provenance & Content Authenticity): C2PA validation, HSM-backed sig
 
 | Repository | Description |
 |------------|-------------|
+| [**content-authenticity-validator**](https://github.com/RajISG-BP/content-authenticity-validator) | RPCA Validator — public face, interop notes, live at contentauthenticity.rajisg.com/validate |
 | [**rajisg-trust-agent**](https://github.com/RajISG-BP/rajisg-trust-agent) | Validate-first compliance agent — Google ADK + Gemini, wired to live RPCA |
 
 ---
