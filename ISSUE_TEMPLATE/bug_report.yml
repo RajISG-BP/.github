@@ -1,0 +1,18 @@
+name: Client or documentation issue
+description: Report a reproducible issue using synthetic data.
+body:
+  - type: markdown
+    attributes:
+      value: Never include credentials, customer content or private records.
+  - type: input
+    id: version
+    attributes:
+      label: Product or client version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction and expected result
+    validations:
+      required: true
