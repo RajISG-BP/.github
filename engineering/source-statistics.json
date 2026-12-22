@@ -1,0 +1,28 @@
+{
+  "measured_date": "2026-12-22",
+  "metric": "Unique nonblank physical source lines, including comments and docstrings",
+  "scope": "Selected engineering projects; implementation, tests/validation and engineering tools. Not the entire organization or deployed-only code.",
+  "source_lines": 134149,
+  "source_files": 845,
+  "categories": {
+    "Engineering tools": {
+      "files": 233,
+      "physical_lines": 23645,
+      "nonblank_lines": 22437
+    },
+    "Implementation source": {
+      "files": 434,
+      "physical_lines": 100862,
+      "nonblank_lines": 91624
+    },
+    "Tests / validation harnesses": {
+      "files": 178,
+      "physical_lines": 22085,
+      "nonblank_lines": 20088
+    }
+  },
+  "duplicate_copies_removed": 15,
+  "method": "Known vendor/dependency/build/runtime/data/documentation/binary paths and detected generated/minified files excluded. Content deduplicated after normalizing line endings. Path/name based category classification.",
+  "limits": "Line count measures development volume, not executable statements, test passes, security, ownership of every line or production readiness. Known third-party exclusions are not an exhaustive license review.",
+  "source_disclosure": "Aggregate statistics only; proprietary source and file-level inventory remain private."
+}
