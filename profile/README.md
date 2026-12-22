@@ -1,57 +1,75 @@
 # RajISG
 
-**Public trust infrastructure for the digital and AI era.**
+**Content provenance and digital-trust engineering.**
 
-RajISG develops technology, research and initiatives for digital trust.
-RPCA and Transponder bring Content Credentials and image provenance
-workflows to developers.
+RajISG builds RPCA Content Credentials and Transponder: tools for inspecting
+provenance, protecting content and recovering the records of registered originals.
+Our work also spans cryptographic infrastructure, identity and public-interest
+research.
 
-[Transponder](https://rajisg.com/provenance-pilot/) ·
-[Developer API](https://pilot-api.rajisg.com/docs) ·
-[Record registry](https://rajisg.com/records/) ·
-[Company](https://rajisg.com)
+[Transponder](https://rajisg.com/transponder/) |
+[Content Authenticity](https://rajisg.com/content-authenticity/) |
+[Validate](https://rajisg.com/content-authenticity/validate/) |
+[Issue Content Credentials](https://rajisg.com/content-authenticity/issue) |
+[Company](https://rajisg.com/)
 
-![RajISG Transponder — Protect and Verify workspace](../assets/transponder.png)
+## Products and engineering
 
-## The workflow
+**Transponder** - Protect and Verify workflows connecting signed Content
+Credentials, Neural Mark and fingerprint evidence, Content Provenance Records
+and registered-original recovery. Access and supported processing profiles are
+controlled by the service. Recovering an original's record does not make its
+signature cover a modified submitted copy.
 
-Protect → signed image → Content Provenance Record → Verify → provenance recovery.
+**RPCA Content Credentials** - credential generation and validation, with
+AI-labelling and provenance-record workflows. Credential validity, signer trust
+and recovered provenance are reported as separate findings.
 
-RPCA provides C2PA credential generation and validation. Neural Mark and
-fingerprint matching provide continuity routes. The Content Provenance Record
-brings the issued identity, credentials and recorded evidence together;
-DIGITAL NUTRITIONAL LABEL remains its legacy record name.
+**Quantum Core and RQH** - private engineering for cryptographic components and
+planned authentication integration. This is development work, not an available
+quantum-secure website or cloud sign-in service.
 
-## Official conformance
+## Measured engineering footprint
+
+**134,149 nonblank source lines across 845 unique selected source files.**
+Measured on **22 December 2026**.
+
+| Source category | Nonblank lines | Unique files |
+| --- | ---: | ---: |
+| Implementation source | 91,624 | 434 |
+| Tests and validation harnesses | 20,088 | 178 |
+| Engineering tools | 22,437 | 233 |
+
+These are physical source lines, including comments and docstrings. The count
+covers selected engineering projects, including development and prototypes;
+it is not an organization-wide or production-only total. Known third-party
+libraries, generated/minified material, build outputs and duplicate copies are
+excluded. It is a volume measurement, not a security or quality certification.
+
+[Measurement method and scope](https://github.com/RajISG-BP/.github/blob/main/engineering/MEASUREMENT.md) |
+[Aggregate statistics](https://github.com/RajISG-BP/.github/blob/main/engineering/source-statistics.json)
+
+## Official C2PA conformance
 
 | RPCA product role | Specification | Listed minimum version | Conformance date |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Validator | C2PA 2.2 | 1.7.0 | 16 July 2026 |
 | Generator | C2PA 2.4 | 1.7.0 | 8 September 2026 |
 
-These are product listings with specific format and capability scopes.
-[Check the official C2PA list](https://spec.c2pa.org/conformance-explorer/).
-Transponder is the interface; an individual result still reports its own
-validity, trust and signature coverage. Recovering an original record does
-not make the original signature cover a changed file.
+The listings have specific container and capability scopes. They do not establish
+signer trust, every Transponder format or watermark robustness.
+[Inspect the official records](https://spec.c2pa.org/conformance-explorer/) |
+[Read our scope and result notes](https://github.com/RajISG-BP/content-authenticity-validator).
 
-## Build with RajISG
+## Public evidence, controlled source access
 
-| Repository | Start here |
-|---|---|
-| [Provenance API](https://github.com/RajISG-BP/rajisg-provenance-api) | Python HTTPS client, API reference and partner integration |
-| [Provenance Examples](https://github.com/RajISG-BP/provenance-examples) | Synthetic sample, workflow guide and recorded evidence |
-| [Content Authenticity Validator](https://github.com/RajISG-BP/content-authenticity-validator) | Result meanings, format scope and interoperability notes |
+This organization publishes product information, scoped conformance material
+and aggregate engineering evidence. Product implementation, model weights,
+signing systems, client code and development tools are kept in private
+repositories for now. Public website access does not grant source access or
+unrestricted service usage.
 
-
-Integration libraries and documentation are public-facing materials. The
-Neural Mark and fingerprint engines, model weights and signing systems remain
-proprietary and private. API access and licensing are arranged separately.
-
-## Wider work and collaboration
-
-Our work also spans [Research](https://rajisg.com/research),
+For product access and collaboration, use [RajISG contact](https://rajisg.com/contact).
+Explore [Research](https://rajisg.com/research),
 [Studios](https://rajisg.com/studios) and
-[Community](https://rajisg.com/community), alongside
-[standards and institutional participation](https://rajisg.com/relations).
-For developer feedback, support and collaboration: relations@rajisg.com.
+[Community](https://rajisg.com/community/).
