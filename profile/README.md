@@ -64,9 +64,9 @@ signer trust, every Transponder format or watermark robustness.
 ## Public evidence, controlled source access
 
 This organization publishes product information, scoped conformance material
-and aggregate engineering evidence. Product implementation, model weights,
-signing systems, client code and development tools are kept in private
-repositories for now. Public website access does not grant source access or
+and aggregate engineering evidence. Product source repositories, client code
+and development tools are private for now. Model artifacts and signing credentials
+are not published here. Public website access does not grant repository access or
 unrestricted service usage.
 
 For product access and collaboration, use [RajISG contact](https://rajisg.com/contact).
